@@ -24,7 +24,7 @@ html , body{
     margin: 2px;
 }
 .logo{
-    background-image: url(image/amazon_logo.png);
+    background-image: url(/amazon_logo\ copy.png);
     height: 50px;
     width: 100%;
     background-size: cover;
@@ -266,7 +266,7 @@ html , body{
    align-items: center;
  }
  .logo2{
-   background-image: url(amazon_logo.png);
+   background-image: url(/amazon_logo\ copy.png);
    height: 50px;
    width: 100px;
    background-size: cover;
